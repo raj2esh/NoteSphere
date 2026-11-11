@@ -1,0 +1,10 @@
+build/
+.gradle/
+.gradle-home/
+.android-user-home/
+local.properties
+logs/
+build-output/
+keystore.properties
+*.jks
+.api/
